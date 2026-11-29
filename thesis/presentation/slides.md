@@ -6,9 +6,14 @@ paginate: true
 style: |
   em { font-size: 0.55em; color: #666; font-style: normal; }
   table { font-size: 0.78em; }
+  section.diagram pre { font-size: 0.92em; }
+  section.lead { text-align: center; }
 ---
 
-<!-- _paginate: false -->
+<!--
+_class: lead
+_paginate: false
+-->
 
 # Автоматизированная система контроля безопасности кода в конвейере CI/CD
 
@@ -59,6 +64,8 @@ style: |
 
 ---
 
+<!-- _class: diagram -->
+
 # Четыре сервиса: API принимает, worker проверяет
 
 ```
@@ -74,7 +81,7 @@ GitHub Actions / GitLab CI
        v                                            v
      [ postgres ]                              [ reportsdata ]
      прогоны, находки, политика                JSON и HTML
-     7 таблиц
+     12 таблиц, 7 миграций
 ```
 
 *worker пишет находки в postgres и отчёты в том reportsdata; api только читает*
@@ -109,17 +116,21 @@ GitHub Actions / GitLab CI
 
 # Первый досмотр: 15 находок, задержан
 
-![w:1000](img/runs.png)
+<!-- кроп docs/screenshots/project.png, блок «Последние досмотры»; исходник не изменялся -->
 
-3 находки статического анализа, 1 секрет, 11 уязвимых зависимостей. Клиент вернул код 1, пайплайн остановлен.
+![w:1150](img/runs.png)
+
+3 находки SAST, 1 секрет, 11 зависимостей; клиент вернул код 1.
 
 ---
 
 # После описи: те же 15 находок, пропущен
 
-![w:1000](img/scan-head.png)
+<!-- кроп docs/screenshots/scan.png, шапка досмотра с вердиктом; исходник не изменялся -->
 
-Все находки в состоянии existing, новых нет. Релиз проходит, шум остаётся в отчёте.
+![w:1150](img/scan-head.png)
+
+Находок 15, новых 0: все в состоянии existing, релиз проходит.
 
 ---
 
