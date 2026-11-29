@@ -74,6 +74,8 @@
 33. Snyk documentation. URL: https://docs.snyk.io/
 34. GitLab Docs. Application security. URL: https://docs.gitlab.com/user/application_security/
 35. GitHub Docs. About protected branches. URL: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches
+36. ГородРабот.ру. Статистика зарплат в Уфе за 2026 год: программист. URL:
+    https://ufa.gorodrabot.ru/salaries/programmist (дата обращения: 29.11.2026).
 
 ## Что добавить по ходу главы 1
 
