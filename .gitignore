@@ -35,6 +35,9 @@ artifacts/
 .vscode/
 *.iml
 
+# Сборка ВКР: .docx и PDF получаются скриптом
+thesis/out/
+
 # OS
 Thumbs.db
 .DS_Store

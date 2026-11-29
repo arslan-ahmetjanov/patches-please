@@ -38,6 +38,9 @@ packages = ["patches_please"]
 [tool.ruff]
 line-length = 100
 target-version = "py312"
+# В thesis/src лежат главы ВКР в markdown с листингами кода. Ruff 0.17 форматирует
+# код и внутри markdown, отчего страницы работы перестают совпадать с вёрсткой.
+extend-exclude = ["thesis/src"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]
