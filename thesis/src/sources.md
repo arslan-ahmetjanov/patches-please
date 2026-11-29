@@ -71,6 +71,9 @@
 30. Docker Compose documentation. URL: https://docs.docker.com/compose/
 31. uv documentation. URL: https://docs.astral.sh/uv/
 32. pytest documentation. URL: https://docs.pytest.org/
+33. Snyk documentation. URL: https://docs.snyk.io/
+34. GitLab Docs. Application security. URL: https://docs.gitlab.com/user/application_security/
+35. GitHub Docs. About protected branches. URL: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches
 
 ## Что добавить по ходу главы 1
 
