@@ -626,7 +626,11 @@ class ThesisBuilder:
             size=Pt(12),
         )
         title("«Уфимский государственный нефтяной технический университет»", size=Pt(12))
-        title("Кафедра ПМЭП", size=Pt(12), space_after=Pt(24))
+        title(
+            "Кафедра проектного менеджмента и экономики предпринимательства",
+            size=Pt(12),
+            space_after=Pt(24),
+        )
         title("ВЫПУСКНАЯ КВАЛИФИКАЦИОННАЯ РАБОТА", bold=True, size=Pt(16), space_before=Pt(12))
         title("на тему:", space_before=Pt(12))
         title(
@@ -639,7 +643,7 @@ class ThesisBuilder:
             space_before=Pt(24),
             space_after=Pt(24),
         )
-        self._form_line("Студент группы БИЦз-22-01")
+        self._form_line("Студент группы БИЦз-22-01 Ахметжанов А. Р.")
         self._form_line("Руководитель", space_before=Pt(12))
         self._title_line("Уфа", space_before=Pt(360))
         self._title_line("2026")
@@ -688,12 +692,20 @@ class ThesisBuilder:
             size=Pt(12),
         )
         self._title_line("«Уфимский государственный нефтяной технический университет»", size=Pt(12))
-        self._title_line("Кафедра ПМЭП", size=Pt(12), space_after=Pt(18))
+        self._title_line(
+            "Кафедра проектного менеджмента и экономики предпринимательства",
+            size=Pt(12),
+            space_after=Pt(18),
+        )
         self._title_line("ЗАДАНИЕ", bold=True)
         self._title_line("на выполнение выпускной квалификационной работы", space_after=Pt(18))
-        self._form_line("Студент ")
-        self._form_line("Группа ", space_before=Pt(12))
-        self._form_line("Тема ", space_before=Pt(12))
+        self._form_line("Студент  Ахметжанов Арслан Ринатович")
+        self._form_line("Группа  БИЦз-22-01", space_before=Pt(12))
+        self._form_line(
+            "Тема  Автоматизированная система контроля безопасности кода "
+            "в конвейере CI/CD",
+            space_before=Pt(12),
+        )
         self._ruled_line()
         self._form_line("Исходные данные ", space_before=Pt(12))
         for _ in range(3):
